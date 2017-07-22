@@ -27,7 +27,7 @@ Intents provides the side-effects that we inject into our components.
 
 The intents dictate how our component behaves. Each intent perform one, and only one, action.
 
-There are two general types of intents, data intents and effect intents. The majority of intents are currently effect intents.
+There are two general types of intents, _data_ intents and _effect_ intents. The majority of intents are currently effect intents.
 
 From an implementation perspective, intents are functions, that when called, return an object. The returned object MUST have an `action` function that receives an array of `visuals` as its parameter.
 
@@ -41,9 +41,24 @@ From an implementation perspective, intents are functions, that when called, ret
 * $maxDiameter - Scales the width and height based on the value of the largest ellipse
 * etc.
 
-### Intent Internals
+**Internals of Intents**
 
-Here is the code for the `$noop` intent:
+Each intent is a function that returns an `Object`. The `Object` consists of the following parts:
+
+```js
+{
+  type: {String} - this should be set to "effects"
+  name: {String} - the name of your intent
+  data: {Object} - specific to your intent.
+  action(visuals) {
+    // Do one thing here. Something magical perhaps.
+  }
+}
+```
+
+Here are some examples of existing _effect_ intents.
+
+The code for the `$noop` intent:
 
 ```js
 /**
@@ -56,7 +71,7 @@ function $noop(callback) {
     type: "effects",
     name: "noop",
     data: null,
-    action: function(visuals) {
+    action(visuals) {
       if ($isTruthy(callback)) {
         callback();
       }
@@ -65,7 +80,7 @@ function $noop(callback) {
 }
 ```
 
-Here is the code for the `$yOffset` intent:
+The code for the `$yOffset` intent:
 
 ```js
 /**
