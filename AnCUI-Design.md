@@ -1,6 +1,4 @@
-# AnCUI
-
-AnCUI is a JavaScript (ECMAScript 2015) library that can be used for rich-data presentation. The implementation of the library adheres to the [Anemic Components](./Home.md) principles.
+AnCUI is a JavaScript (ECMAScript 2015) library that can be used for rich-data presentation. The implementation of the library adheres to the [Anemic Components](./Home) principles.
 
 #### What is rich-data presentation?
 

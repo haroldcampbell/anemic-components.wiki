@@ -1,8 +1,4 @@
-# Anemic Components
-
-[![Build Status](https://travis-ci.org/haroldcampbell/anemic-components.svg?branch=master)](https://travis-ci.org/haroldcampbell/anemic-components)
-
-Anemic Components adhere to five core design principles. When adopted, the resulting components/libraries can be used to:
+**Anemic Components** adhere to five core design principles. When adopted, the resulting components/libraries can be used to:
 
 * visualize rich-data
 * perform analytics
@@ -27,7 +23,7 @@ Specifically, the components:
 
 # Practical Example
 
-<img src="common/images/advanced-example.png" width="400" />
+<img src="https://github.com/haroldcampbell/anemic-components/wiki/common/images/advanced-example.png" width="400" />
 
 Give the image above, we can describe the image as follows:
 
@@ -60,5 +56,5 @@ We can easily follow the intent:
 With regards to simplicity and clarity, the code speaks for itself :)
 
 Jump to:
-- [How does it work](./ancui-design.md)
-- [Quick exmaples](./quick-examples.md)
+- [AnCUI Design](./AnCUI-Design)
+- [Quick examples](./Quick-Examples)
